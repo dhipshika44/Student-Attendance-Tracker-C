@@ -41,3 +41,11 @@ A menu-driven console application built in C using **Structures** and **Binary F
 | Invalid Case 1 | Invalid Case 2 |
 | :---: | :---: |
 | ![Invalid Case 1](<invalidcase1.png>) | ![Invalid Case 2](<invalidcase2.png>) |
+
+## How to Run
+1. Clone the repository or download `attendance_tracker.c`.
+2. Compile and run the code using GCC (or paste it into [OnlineGDB C Compiler](https://onlinegdb.com)):
+   ```bash
+   gcc attendance_tracker.c -o attendance_tracker
+   ./attendance_tracker
+   ```
